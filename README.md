@@ -33,7 +33,7 @@ End-to-end credit risk scoring pipeline built on the Kaggle *Give Me Some Credit
 
 Portfolio approval policies ($\text{PD} < p^*$) are evaluated on the test set under the baseline assumptions of a **$10,000** loan size, **8%** net margin on performing loans, **65%** Loss Given Default (`LGD`), and a **4.5%** maximum approved-portfolio default rate:
 
-* **Baseline Optimal Cutoff:** Under the baseline configuration (`LGD = 65%`, `Net Margin = 8%`), the constrained optimal threshold is **$p^* = 0.097$**, delivering a **+4,523,400 EUR** incremental gain over an unscreened approve-all policy while keeping realized default risk within the `4.5%` cap.
+* **Baseline Optimal Cutoff:** Under the baseline configuration (`LGD = 65%`, `Net Margin = 8%`), the constrained optimal threshold is **$`p^* = 0.097`$**, delivering a **+4,523,400 EUR** incremental gain over an unscreened approve-all policy while keeping realized default risk within the `4.5%` cap.
 * **Sensitivity Across LGD & Net Margin:** Across `LGD` in `{50%, 65%, 80%}` and `Net Margin` in `{6%, 8%, 10%}`, empirical $p^*$ ranges from `0.088` to `0.168` and incremental gain vs. no scoring ranges from **+2,705,000 EUR** to **+6,726,000 EUR** on test.
 
 | LGD | Net Margin | Empirical p* (Test) | Gain vs. No Scoring (EUR) |
