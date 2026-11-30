@@ -84,7 +84,7 @@ Rather than relying on an arbitrary classification threshold (such as $0.50$), t
 
 ### Sensitivity Analysis (`LGD` vs. Net Margin)
 
-To test policy robustness across shifting macroeconomic and pricing regimes, $p^*$ is re-optimized over a $3 \times 3$ grid of $\text{LGD} \in \{50\%, 65\%, 80\%\}$ and $\text{Net Margin} \in \{6\%, 8\%, 10\%\}$:
+To test policy robustness across shifting macroeconomic and pricing regimes, $p^*$ is re-optimized over a $3 \times 3$ grid of **LGD** (`50%`, `65%`, `80%`) and **Net Margin** (`6%`, `8%`, `10%`):
 
 * Higher $\text{LGD}$ increases the cost of false approvals, tightening $p^*$ toward `0.088–0.097` and amplifying the incremental value of risk scoring up to **+€6,726,000** on test.
 * Higher net margins on performing loans allow slightly looser cutoffs (up to $p^* = 0.168$ when $\text{LGD} = 50\%$ and $\text{Net Margin} = 10\%$) while still respecting the `4.5%` risk constraint.
