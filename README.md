@@ -117,4 +117,4 @@ To test policy robustness across shifting macroeconomic and pricing regimes, $p^
 
 **Daniel Hernández Vega**  
 * **GitHub:** [github.com/danihvega19](https://github.com/danihvega19)
-* **LinkedIn:** [linkedin.com/in/daniel-hernandez-vega-624773386](https://www.linkedin.com/in/daniel-hernandez-vega)
+* **LinkedIn:** [linkedin.com/in/daniel-hernandez-vega](https://www.linkedin.com/in/daniel-hernandez-vega)
